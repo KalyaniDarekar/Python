@@ -1,7 +1,7 @@
 
 Age = int(input("Enter Your Age :"))
 #selection
-if(Age>60):
+if(Age >= 60):
     print("you are senior citizon")
     
 else:

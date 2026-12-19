@@ -1,4 +1,4 @@
-def Area(Radious,PI=3.14):
+def Area(PI=3.14,Radious):    # issue -can't give default argument at the first 
     Result = None
     Result = PI *Radious*Radious
     return Result

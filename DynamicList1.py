@@ -1,0 +1,12 @@
+def main():
+    Data = []
+    size = int(input("Enter number of elements :"))
+    print("Please Enter the elements :")
+    for i in range(size):
+        No = int(input())
+        Data.append(No)
+    print("User Entered Data :",Data)
+
+
+if __name__ == "__main__":
+    main()
